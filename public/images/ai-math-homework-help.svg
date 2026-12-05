@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#eef2ff"/>
+  <rect x="90" y="70" width="620" height="490" rx="20" fill="#ffffff" stroke="#c7d2fe" stroke-width="4"/>
+  <g stroke="#dbeafe" stroke-width="3">
+    <path d="M90 160 h620"/><path d="M90 240 h620"/><path d="M90 320 h620"/><path d="M90 400 h620"/><path d="M90 480 h620"/>
+  </g>
+  <path d="M160 70 v490" stroke="#fecaca" stroke-width="3"/>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="40" fill="#1e293b">
+    <text x="190" y="145">3(x − 4) + 2 = 5x − 6</text>
+    <text x="190" y="225">3x − 10 = 5x − 6</text>
+    <text x="190" y="305">−10 = 2x − 6</text>
+    <text x="190" y="385">−4 = 2x</text>
+    <text x="190" y="465" font-weight="700" fill="#4f46e5">x = −2</text>
+  </g>
+  <g fill="none" stroke="#16a34a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M620 210 l16 16 l30 -34"/>
+    <path d="M620 290 l16 16 l30 -34"/>
+    <path d="M620 370 l16 16 l30 -34"/>
+    <path d="M620 450 l16 16 l30 -34"/>
+  </g>
+  <path d="M790 120 h320 a24 24 0 0 1 24 24 v150 a24 24 0 0 1 -24 24 h-230 l-50 46 v-46 h-40 a24 24 0 0 1 -24 -24 v-150 a24 24 0 0 1 24 -24z" fill="#4f46e5"/>
+  <g font-family="ui-sans-serif,Helvetica,Arial,sans-serif" fill="#ffffff" font-size="28" font-weight="700">
+    <text x="815" y="175">Hint:</text>
+    <text x="815" y="220" font-weight="400" font-size="26">What happens if you</text>
+    <text x="815" y="258" font-weight="400" font-size="26">subtract 3x from both</text>
+    <text x="815" y="296" font-weight="400" font-size="26">sides?</text>
+  </g>
+  <circle cx="900" cy="470" r="62" fill="#ffffff" stroke="#4f46e5" stroke-width="6"/>
+  <path d="M880 450 a20 20 0 1 1 28 18 c-8 4 -8 10 -8 18" fill="none" stroke="#4f46e5" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="900" cy="505" r="6" fill="#4f46e5"/>
+  <g font-family="ui-sans-serif,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#3730a3" text-anchor="middle">
+    <text x="400" y="600">Your steps</text>
+    <text x="960" y="600">AI hints, not answers</text>
+  </g>
+</svg>
