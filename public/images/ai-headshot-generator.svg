@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f1f5f9"/>
+  <g transform="rotate(-4 330 315)">
+    <rect x="200" y="85" width="260" height="460" rx="36" fill="#1e293b"/>
+    <rect x="216" y="115" width="228" height="400" rx="18" fill="#fde68a"/>
+    <rect x="216" y="115" width="228" height="140" rx="18" fill="#fcd34d"/>
+    <rect x="312" y="350" width="46" height="50" fill="#d9a07c"/>
+    <rect x="300" y="380" width="70" height="135" fill="#f97316"/>
+    <path d="M250 515 Q255 410 330 400 Q405 410 410 515 Z" fill="#f97316"/>
+    <circle cx="335" cy="310" r="62" fill="#e8b48f"/>
+    <path d="M273 300 Q280 240 335 240 Q395 240 398 300 Q370 270 335 275 Q300 270 273 300 Z" fill="#3f2a1d"/>
+    <circle cx="315" cy="310" r="5" fill="#1e293b"/><circle cx="357" cy="310" r="5" fill="#1e293b"/>
+    <path d="M318 338 Q336 350 354 338" stroke="#1e293b" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <rect x="300" y="98" width="60" height="8" rx="4" fill="#334155"/>
+  </g>
+  <g transform="translate(600 315)">
+    <circle r="46" fill="#0f766e"/>
+    <path d="M-18 0 H18 M6 -14 L20 0 L6 14" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="rotate(3 870 315)">
+    <rect x="680" y="105" width="380" height="420" fill="#ffffff" stroke="#cbd5e1" stroke-width="4"/>
+    <rect x="700" y="125" width="340" height="380" fill="#cbd5e1"/>
+    <rect x="845" y="330" width="50" height="70" fill="#d9a07c"/>
+    <path d="M730 505 Q740 400 870 385 Q1000 400 1010 505 Z" fill="#1e3a8a"/>
+    <path d="M840 388 L870 450 L900 388 Z" fill="#ffffff"/>
+    <path d="M840 388 L870 450 L855 505 L815 400 Z" fill="#172554"/>
+    <path d="M900 388 L870 450 L885 505 L925 400 Z" fill="#172554"/>
+    <circle cx="870" cy="290" r="66" fill="#e8b48f"/>
+    <path d="M804 280 Q810 215 870 215 Q933 215 936 280 Q905 248 870 252 Q835 248 804 280 Z" fill="#3f2a1d"/>
+    <circle cx="848" cy="290" r="5" fill="#1e293b"/><circle cx="892" cy="290" r="5" fill="#1e293b"/>
+    <path d="M851 320 Q870 333 889 320" stroke="#1e293b" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g font-family="ui-sans-serif,Helvetica,Arial,sans-serif" text-anchor="middle" font-size="30" font-weight="700" fill="#1e293b">
+    <text x="330" y="595">Selfie</text>
+    <text x="870" y="595">Headshot</text>
+  </g>
+</svg>
