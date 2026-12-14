@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#eff6ff"/>
+  <defs>
+    <clipPath id="l"><rect x="70" y="95" width="480" height="400" rx="18"/></clipPath>
+    <clipPath id="r"><rect x="650" y="95" width="480" height="400" rx="18"/></clipPath>
+    <g id="scene">
+      <rect width="480" height="230" fill="#bae6fd"/>
+      <circle cx="380" cy="70" r="38" fill="#fde68a"/>
+      <rect y="200" width="480" height="60" fill="#38bdf8"/>
+      <rect y="255" width="480" height="145" fill="#fde7c2"/>
+      <rect x="250" y="175" width="10" height="120" fill="#92400e"/>
+      <path d="M255 175 q-60 -10 -80 30 M255 175 q60 -10 80 30 M255 175 q-20 -40 -60 -40 M255 175 q20 -40 60 -40" stroke="#16a34a" stroke-width="12" fill="none" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g clip-path="url(#l)">
+    <use href="#scene" x="70" y="95"/>
+    <circle cx="170" cy="300" r="20" fill="#7c2d12"/>
+    <rect x="150" y="322" width="40" height="80" rx="14" fill="#ef4444"/>
+    <ellipse cx="170" cy="350" rx="62" ry="98" fill="#a855f7" fill-opacity="0.35" stroke="#7c3aed" stroke-width="4" stroke-dasharray="12 8"/>
+  </g>
+  <g clip-path="url(#r)">
+    <use href="#scene" x="650" y="95"/>
+  </g>
+  <rect x="70" y="95" width="480" height="400" rx="18" fill="none" stroke="#93c5fd" stroke-width="4"/>
+  <rect x="650" y="95" width="480" height="400" rx="18" fill="none" stroke="#93c5fd" stroke-width="4"/>
+  <path d="M575 295 h50 m-18 -18 l18 18 -18 18" stroke="#1d4ed8" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="ui-sans-serif,Helvetica,Arial,sans-serif" font-weight="700">
+    <text x="310" y="560" font-size="34" fill="#1e3a8a" text-anchor="middle">Brush it</text>
+    <text x="890" y="560" font-size="34" fill="#1e3a8a" text-anchor="middle">Gone</text>
+  </g>
+</svg>
