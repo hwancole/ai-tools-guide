@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f6f1e9"/>
+  <rect x="0" y="500" width="1200" height="130" fill="#e6dccb"/>
+  <!-- sketch cards -->
+  <g fill="#ffffff" stroke="#cbbfa9" stroke-width="3">
+    <rect x="80" y="90" width="200" height="200" rx="14"/>
+    <rect x="310" y="90" width="200" height="200" rx="14"/>
+    <rect x="80" y="320" width="200" height="200" rx="14"/>
+    <rect x="310" y="320" width="200" height="200" rx="14"/>
+  </g>
+  <g fill="none" stroke="#8a7d6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8">
+    <circle cx="180" cy="190" r="60"/>
+    <path d="M370 230 L410 140 L450 230 Z"/>
+    <path d="M130 470 Q180 360 230 470"/>
+    <rect x="360" y="370" width="100" height="100" rx="20"/>
+  </g>
+  <!-- arrow -->
+  <path d="M560 305 H700" stroke="#c0623b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M680 275 L720 305 L680 335" fill="none" stroke="#c0623b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- finished logo -->
+  <rect x="770" y="110" width="360" height="390" rx="24" fill="#ffffff" stroke="#d9ccb6" stroke-width="3"/>
+  <circle cx="950" cy="290" r="130" fill="#4a2c2a"/>
+  <path d="M885 255 H1005 V315 Q1005 360 945 360 Q885 360 885 315 Z" fill="#f3e5c7"/>
+  <path d="M1005 270 Q1040 270 1040 295 Q1040 320 1005 320" fill="none" stroke="#f3e5c7" stroke-width="12"/>
+  <path d="M925 235 Q910 210 930 190 Q950 170 935 145" fill="none" stroke="#f3e5c7" stroke-width="10" stroke-linecap="round"/>
+  <path d="M965 235 Q950 210 970 190" fill="none" stroke="#f3e5c7" stroke-width="10" stroke-linecap="round"/>
+  <rect x="860" y="440" width="180" height="16" rx="8" fill="#4a2c2a"/>
+  <!-- sparkle -->
+  <path d="M1110 90 L1120 115 L1145 125 L1120 135 L1110 160 L1100 135 L1075 125 L1100 115 Z" fill="#e2a23b"/>
+</svg>
