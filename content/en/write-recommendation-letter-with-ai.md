@@ -2,6 +2,7 @@
 title: "How to Write a Letter of Recommendation With AI (+ Prompts)"
 description: "Use ChatGPT, Claude, Gemini or Copilot to draft a strong recommendation letter for a student, employee or colleague: what to collect first, copy-paste prompts and what to check."
 date: 2026-12-17
+updated: 2026-12-18
 key: write-recommendation-letter-with-ai
 tags: [work, writing, education, career, chatgpt, claude, gemini, copilot, beginner]
 cover: /images/write-recommendation-letter-with-ai.svg
@@ -37,7 +38,7 @@ Private-chat options, as of December 2026, according to each vendor:
 
 - **ChatGPT Temporary Chat:** doesn't appear in your history and isn't used to train models while it stays temporary. OpenAI says it may keep a copy for up to 30 days for safety.
 - **Claude incognito chats:** available on all Claude plans, including Free. They aren't saved to your chat history or memory and aren't used for training; Anthropic keeps them for 30 days by default.
-- **Gemini Temporary Chats:** don't appear in your recent chats or Gemini Apps Activity and aren't used to personalize Gemini or train Google's models. Google says they're kept for up to 72 hours.
+- **Gemini Temporary Chats:** don't appear in your recent chats or Gemini Apps Activity and aren't used to personalize Gemini or train Google's models. Google keeps them for around two months (up from 72 hours, per a November 2026 change).
 
 For more options, see [how to stop ChatGPT, Claude and Gemini training on your chats](/ai-tools-guide/en/stop-ai-training-on-your-chats/).
 

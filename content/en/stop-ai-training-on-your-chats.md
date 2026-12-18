@@ -2,6 +2,7 @@
 title: "How to Stop ChatGPT, Claude and Gemini Training on Your Chats"
 description: "Turn off AI model training on your conversations in ChatGPT, Claude, Gemini and Copilot. Exact menu paths, what each setting really does, and private chat options."
 date: 2026-11-08
+updated: 2026-12-18
 key: stop-ai-training-on-your-chats
 tags: [privacy, settings, chatgpt, claude, gemini, copilot, beginner]
 cover: /images/stop-ai-training-on-your-chats.svg
@@ -24,7 +25,7 @@ Most free and paid personal AI chatbots can use your conversations to improve th
 |---|---|---|---|
 | ChatGPT | Improve the model for everyone | Settings > Data Controls | New chats aren't used for training; your history stays |
 | Claude | Help improve our AI models | Settings > Privacy | New and past chats aren't used for future training; your history stays |
-| Gemini | Keep Activity | Settings & help > Activity | Future chats aren't saved to your activity or used for training; kept 72 hours |
+| Gemini | Keep Activity | Settings & help > Activity | Future chats aren't saved to your activity or used for training; kept around two months |
 | Copilot (new app) | No training toggle | n/a | Microsoft says chats aren't used to train foundation models |
 
 All of this applies to **personal accounts**. Work and school accounts usually follow different rules (see the section near the end).
@@ -88,12 +89,12 @@ Gemini's setting is called **Keep Activity**, and Google says it controls "wheth
 What happens next:
 
 - Your future chats won't appear in your activity and won't be used to train Google's AI models, unless you send feedback.
-- Google still keeps them for **72 hours** so Gemini can respond, process feedback and protect against abuse.
+- Google still keeps them for **around two months** (up from 72 hours, a change Google announced in November 2026) so Gemini can respond, process feedback and protect against abuse.
 - Some features stop working. Google's help page says only a short list of apps (Device assistance, Gemini Notebook, Messages, Phone and WhatsApp) stays available, and some Connected Apps become unavailable.
 
 **About human reviewers:** Google says a subset of chats are reviewed by people, including trained service providers. Reviewed chats are disconnected from your account and kept for up to **3 years**, even if you later delete your activity. That's the main reason Google advises against typing confidential information into Gemini.
 
-**A middle ground:** if you want to keep your history, leave Keep Activity on and set **auto-delete** to 3 months (the default is 18 months). Go to **Settings & help > Activity** and pick **Choose an auto-delete option**. Or use **Temporary chats**, which Google says aren't used to train its models and are kept for 72 hours.
+**A middle ground:** if you want to keep your history, leave Keep Activity on and set **auto-delete** to 3 months (the default is 18 months). Go to **Settings & help > Activity** and pick **Choose an auto-delete option**. Or use **Temporary chats**, which Google says aren't used to train its models and are kept for around two months.
 
 ## Microsoft Copilot: what the new app says
 
@@ -147,8 +148,8 @@ No. OpenAI says conversations still appear in your history; they just aren't use
 **Is Claude's Incognito mode private?**
 Anthropic says Incognito chats aren't used to improve Claude, even when the training setting is on. They still go through Anthropic's systems to generate answers.
 
-**Why does Gemini keep my chats for 72 hours when Keep Activity is off?**
-Google says it needs them briefly to respond to you, process feedback and protect users and the public. They aren't used for training in that time unless you send feedback.
+**Why does Gemini keep my chats for two months when Keep Activity is off?**
+Google says it needs them to respond to you, process feedback and protect users and the public. They aren't used for training in that time unless you send feedback.
 
 **Can I stop humans from reading my Gemini chats?**
 Turning off Keep Activity stops future chats from being reviewed to improve Google services, according to Google. Chats already reviewed are kept for up to 3 years.
