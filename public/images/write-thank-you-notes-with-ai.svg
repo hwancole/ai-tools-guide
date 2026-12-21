@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fff7ed"/>
+  <g transform="rotate(-6 860 330)">
+    <rect x="720" y="170" width="330" height="230" rx="12" fill="#fde68a" stroke="#f59e0b" stroke-width="4"/>
+    <path d="M720 182 l165 120 l165 -120" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g transform="rotate(4 900 430)">
+    <rect x="760" y="320" width="330" height="230" rx="12" fill="#ffffff" stroke="#fb923c" stroke-width="4"/>
+    <path d="M760 332 l165 120 l165 -120" fill="none" stroke="#fb923c" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <path d="M120 90 l300 -20 l0 480 l-300 20 z" fill="#fed7aa"/>
+  <rect x="140" y="80" width="460" height="480" rx="16" fill="#ffffff" stroke="#fdba74" stroke-width="4"/>
+  <text x="370" y="200" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="64" fill="#9a3412">Thank you</text>
+  <path d="M370 300 c-30 -45 -95 -15 -60 35 l60 55 l60 -55 c35 -50 -30 -80 -60 -35 z" fill="#f97316"/>
+  <g stroke="#e5e7eb" stroke-width="9" stroke-linecap="round">
+    <path d="M200 445 h340"/><path d="M200 480 h290"/><path d="M200 515 h200"/>
+  </g>
+  <g transform="rotate(35 640 300)">
+    <rect x="610" y="120" width="34" height="330" rx="8" fill="#1e3a8a"/>
+    <rect x="610" y="120" width="34" height="60" rx="8" fill="#3b82f6"/>
+    <path d="M610 450 l17 50 l17 -50 z" fill="#fcd34d"/>
+    <path d="M622 485 l5 15 l5 -15 z" fill="#1f2937"/>
+  </g>
+</svg>
