@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fff7ed"/>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0 H0 V30" fill="none" stroke="#dbeafe" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="80" y="70" width="640" height="490" rx="20" fill="#ffffff"/>
+  <rect x="80" y="70" width="640" height="490" rx="20" fill="url(#grid)" stroke="#fdba74" stroke-width="4"/>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="44" fill="#1e293b">
+    <text x="140" y="160">2x + 5 = 17</text>
+    <text x="140" y="260">2x = 17 − 5</text>
+    <text x="140" y="360">2x = 12</text>
+    <text x="140" y="460" font-weight="700" fill="#ea580c">x = 6</text>
+  </g>
+  <g fill="none" stroke="#16a34a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M600 240 l16 16 l30 -34"/>
+    <path d="M600 340 l16 16 l30 -34"/>
+    <path d="M600 440 l16 16 l30 -34"/>
+  </g>
+  <path d="M800 110 h310 a24 24 0 0 1 24 24 v170 a24 24 0 0 1 -24 24 h-220 l-50 46 v-46 h-40 a24 24 0 0 1 -24 -24 v-170 a24 24 0 0 1 24 -24z" fill="#ea580c"/>
+  <g font-family="ui-sans-serif,Helvetica,Arial,sans-serif" fill="#ffffff">
+    <text x="825" y="165" font-size="30" font-weight="700">Pista:</text>
+    <text x="825" y="212" font-size="26">¿Qué pasa si restas 5</text>
+    <text x="825" y="250" font-size="26">en los dos lados</text>
+    <text x="825" y="288" font-size="26">de la ecuación?</text>
+  </g>
+  <rect x="830" y="420" width="170" height="110" rx="18" fill="#ffffff" stroke="#ea580c" stroke-width="6"/>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" fill="#9a3412" text-anchor="middle">
+    <text x="915" y="470">2·6+5</text>
+    <text x="915" y="510">= 17 ✓</text>
+  </g>
+  <g font-family="ui-sans-serif,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#9a3412" text-anchor="middle">
+    <text x="400" y="602">Tus pasos</text>
+    <text x="960" y="602">Pistas y comprobación</text>
+  </g>
+</svg>
