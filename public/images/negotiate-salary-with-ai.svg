@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#ecfdf5"/>
+  <circle cx="1100" cy="70" r="170" fill="#d1fae5"/>
+  <circle cx="80" cy="600" r="130" fill="#d1fae5"/>
+  <rect x="110" y="90" width="500" height="450" rx="22" fill="#ffffff" stroke="#6ee7b7" stroke-width="4"/>
+  <rect x="110" y="90" width="500" height="90" rx="22" fill="#047857"/>
+  <rect x="110" y="150" width="500" height="30" fill="#047857"/>
+  <text x="360" y="150" font-family="Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="5">OFFER</text>
+  <g stroke="#d1d5db" stroke-width="12" stroke-linecap="round">
+    <path d="M165 230 h300"/><path d="M165 270 h240"/>
+  </g>
+  <text x="165" y="370" font-family="Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#9ca3af" text-decoration="line-through">$70k</text>
+  <text x="165" y="470" font-family="Helvetica,Arial,sans-serif" font-size="80" font-weight="700" fill="#047857">$78k</text>
+  <path d="M480 470 L540 360" fill="none" stroke="#16a34a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M540 360 l-36 10 m36 -10 l6 37" fill="none" stroke="#16a34a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+    <rect x="700" y="150" width="400" height="130" rx="28" fill="#ffffff" stroke="#6ee7b7" stroke-width="4"/>
+    <path d="M760 280 l-10 50 l50 -50 z" fill="#ffffff" stroke="#6ee7b7" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="752" y="276" width="56" height="8" fill="#ffffff"/>
+    <g stroke="#a7f3d0" stroke-width="12" stroke-linecap="round"><path d="M750 200 h300"/><path d="M750 235 h220"/></g>
+  </g>
+  <g>
+    <rect x="760" y="360" width="340" height="120" rx="28" fill="#10b981"/>
+    <path d="M1040 480 l10 45 l-50 -45 z" fill="#10b981"/>
+    <g stroke="#ecfdf5" stroke-width="12" stroke-linecap="round"><path d="M810 405 h240"/><path d="M810 440 h170"/></g>
+  </g>
+</svg>
