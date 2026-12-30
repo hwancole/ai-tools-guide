@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity="0.55">
+    <rect x="150" y="190" width="260" height="300" rx="18" fill="#e2e8f0" transform="rotate(-8 280 340)"/>
+    <rect x="170" y="175" width="260" height="300" rx="18" fill="#f1f5f9" transform="rotate(-3 300 325)"/>
+  </g>
+  <rect x="190" y="160" width="260" height="300" rx="18" fill="#ffffff"/>
+  <g stroke="#94a3b8" stroke-width="10" stroke-linecap="round">
+    <path d="M230 220 h180"/><path d="M230 260 h150"/><path d="M230 300 h170"/><path d="M230 340 h120"/><path d="M230 380 h160"/>
+  </g>
+  <circle cx="410" cy="430" r="14" fill="#f59e0b"/>
+  <g fill="none" stroke="#fde68a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M500 315 C560 270 620 270 680 315"/>
+    <path d="M655 290 L685 318 L650 340"/>
+  </g>
+  <path d="M740 210 h120 l30 35 h180 a20 20 0 0 1 20 20 v240 a20 20 0 0 1 -20 20 h-330 a20 20 0 0 1 -20 -20 v-275 a20 20 0 0 1 20 -20 z" fill="#fbbf24"/>
+  <path d="M720 270 h390 v235 a20 20 0 0 1 -20 20 h-350 a20 20 0 0 1 -20 -20 z" fill="#fcd34d"/>
+  <g transform="translate(915 395)" fill="#1e3a8a">
+    <circle r="46"/>
+    <g>
+      <rect x="-12" y="-66" width="24" height="26" rx="5"/>
+      <rect x="-12" y="40" width="24" height="26" rx="5"/>
+      <rect x="-66" y="-12" width="26" height="24" rx="5"/>
+      <rect x="40" y="-12" width="26" height="24" rx="5"/>
+      <rect x="-12" y="-66" width="24" height="26" rx="5" transform="rotate(45)"/>
+      <rect x="-12" y="40" width="24" height="26" rx="5" transform="rotate(45)"/>
+      <rect x="-66" y="-12" width="26" height="24" rx="5" transform="rotate(45)"/>
+      <rect x="40" y="-12" width="26" height="24" rx="5" transform="rotate(45)"/>
+    </g>
+    <circle r="18" fill="#fcd34d"/>
+  </g>
+</svg>
