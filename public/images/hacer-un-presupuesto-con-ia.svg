@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fff7ed"/>
+  <g font-family="ui-sans-serif,Helvetica,Arial,sans-serif">
+    <rect x="80" y="95" width="470" height="440" rx="22" fill="#fff" stroke="#fed7aa" stroke-width="4"/>
+    <text x="115" y="152" font-size="27" font-weight="700" fill="#c2410c">Movimientos de enero</text>
+    <g font-size="21" fill="#334">
+      <text x="115" y="210">Supermercado</text><text x="515" y="210" text-anchor="end">-48,30</text>
+      <text x="115" y="262">Alquiler</text><text x="515" y="262" text-anchor="end">-750,00</text>
+      <text x="115" y="314">Tarifa móvil</text><text x="515" y="314" text-anchor="end">-15,00</text>
+      <text x="115" y="366">Abono transporte</text><text x="515" y="366" text-anchor="end">-20,00</text>
+      <text x="115" y="418">Plataforma de series</text><text x="515" y="418" text-anchor="end">-12,99</text>
+      <text x="115" y="470">Luz</text><text x="515" y="470" text-anchor="end">-54,20</text>
+    </g>
+    <g stroke="#f3f4f6" stroke-width="2"><path d="M110 230 h410 M110 282 h410 M110 334 h410 M110 386 h410 M110 438 h410"/></g>
+    <path d="M578 315 h70" stroke="#ea580c" stroke-width="10" stroke-linecap="round"/>
+    <path d="M628 287 l32 28 l-32 28" fill="none" stroke="#ea580c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="690" y="95" width="430" height="440" rx="22" fill="#fff" stroke="#fed7aa" stroke-width="4"/>
+    <text x="725" y="152" font-size="27" font-weight="700" fill="#c2410c">Presupuesto</text>
+    <g transform="translate(830 330)" fill="none" stroke-width="46">
+      <circle r="95" stroke="#fdba74"/>
+      <circle r="95" stroke="#ea580c" stroke-dasharray="298 597" transform="rotate(-90)"/>
+      <circle r="95" stroke="#fb923c" stroke-dasharray="179 597" stroke-dashoffset="-298" transform="rotate(-90)"/>
+    </g>
+    <g font-size="20" fill="#334">
+      <rect x="965" y="250" width="22" height="22" rx="5" fill="#ea580c"/><text x="997" y="268">Básicos</text>
+      <text x="997" y="292" font-weight="700" fill="#c2410c">50 %</text>
+      <rect x="965" y="320" width="22" height="22" rx="5" fill="#fb923c"/><text x="997" y="338">Caprichos</text>
+      <text x="997" y="362" font-weight="700" fill="#c2410c">30 %</text>
+      <rect x="965" y="390" width="22" height="22" rx="5" fill="#fdba74"/><text x="997" y="408">Ahorro</text>
+      <text x="997" y="432" font-weight="700" fill="#c2410c">20 %</text>
+    </g>
+  </g>
+</svg>
