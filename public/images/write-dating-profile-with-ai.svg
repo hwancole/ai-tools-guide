@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fdf2f8"/>
+  <circle cx="1050" cy="110" r="70" fill="#fbcfe8"/>
+  <circle cx="130" cy="540" r="90" fill="#fce7f3"/>
+  <rect x="420" y="40" width="340" height="560" rx="44" fill="#1f2937"/>
+  <rect x="438" y="62" width="304" height="516" rx="30" fill="#ffffff"/>
+  <rect x="540" y="76" width="100" height="10" rx="5" fill="#e5e7eb"/>
+  <rect x="462" y="104" width="256" height="220" rx="18" fill="#e0e7ff"/>
+  <circle cx="590" cy="190" r="44" fill="#a5b4fc"/>
+  <path d="M510 324 c10 -60 50 -86 80 -86 s70 26 80 86 z" fill="#a5b4fc"/>
+  <rect x="462" y="344" width="150" height="16" rx="8" fill="#374151"/>
+  <g fill="#d1d5db">
+    <rect x="462" y="378" width="256" height="11" rx="5"/>
+    <rect x="462" y="400" width="220" height="11" rx="5"/>
+    <rect x="462" y="422" width="180" height="11" rx="5"/>
+  </g>
+  <circle cx="530" cy="510" r="34" fill="#f3f4f6" stroke="#d1d5db" stroke-width="3"/>
+  <path d="M518 498 l24 24 M542 498 l-24 24" stroke="#9ca3af" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="650" cy="510" r="34" fill="#ec4899"/>
+  <path d="M650 528 c-4 -4 -22 -14 -22 -26 c0 -8 6 -13 12 -13 c4 0 8 2 10 6 c2 -4 6 -6 10 -6 c6 0 12 5 12 13 c0 12 -18 22 -22 26 z" fill="#ffffff"/>
+  <g transform="translate(800 180)">
+    <rect width="300" height="150" rx="28" fill="#ffffff" stroke="#f9a8d4" stroke-width="4"/>
+    <path d="M40 150 l-10 46 l52 -46 z" fill="#ffffff" stroke="#f9a8d4" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="36" y="144" width="60" height="10" fill="#ffffff"/>
+    <g fill="#f472b6">
+      <rect x="36" y="40" width="220" height="14" rx="7"/>
+      <rect x="36" y="68" width="180" height="14" rx="7"/>
+      <rect x="36" y="96" width="120" height="14" rx="7"/>
+    </g>
+  </g>
+  <g transform="translate(150 150)" fill="#f9a8d4">
+    <path d="M60 110 c-8 -8 -50 -34 -50 -62 c0 -18 14 -30 28 -30 c10 0 18 5 22 13 c4 -8 12 -13 22 -13 c14 0 28 12 28 30 c0 28 -42 54 -50 62 z"/>
+  </g>
+  <g transform="translate(230 330) scale(0.55)" fill="#f472b6">
+    <path d="M60 110 c-8 -8 -50 -34 -50 -62 c0 -18 14 -30 28 -30 c10 0 18 5 22 13 c4 -8 12 -13 22 -13 c14 0 28 12 28 30 c0 28 -42 54 -50 62 z"/>
+  </g>
+  <g transform="translate(900 420)" fill="#c084fc">
+    <path d="M30 0 l8 22 l22 8 l-22 8 l-8 22 l-8 -22 l-22 -8 l22 -8 z"/>
+    <path d="M90 60 l5 14 l14 5 l-14 5 l-5 14 l-5 -14 l-14 -5 l14 -5 z"/>
+  </g>
+</svg>
